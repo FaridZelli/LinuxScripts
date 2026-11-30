@@ -88,6 +88,8 @@ You can also increase the scaling factor of Qt apps with `QT_SCALE_FACTOR`:
 ```
 flatpak override --user --env=QT_QPA_PLATFORMTHEME=kde --env=QT_SCALE_FACTOR=1.25
 ```
+## Enable TRIM support for external drives
+See https://github.com/FaridZelli/udev-bridge-controller-trim
 ## Flatpaks and AppImages
 Suggested tools:
 - [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) - Flatpak permission manager
