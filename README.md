@@ -19,26 +19,6 @@ dnf clean all && dnf distro-sync --refresh && reboot
 curl -o ~/fedora_ws_base.sh https://raw.githubusercontent.com/FaridZelli/LinuxScripts/main/fedora_ws_base.sh && chmod a+x ~/fedora_ws_base.sh && ~/fedora_ws_base.sh ; rm -f ~/fedora_ws_base.sh
 ```
    
-## openSUSE Tumbleweed
-   
-### [tumbleweed_base.sh](/tumbleweed_base.sh) (unmaintained)
-<details><summary>Show</summary>
-
-<br>
-   
-- This script automates various maintenance tasks required after a fresh installation,   
-  such as installing non-free drivers and codecs.
-- Please ensure your system is up-to-date before running the script.
-```
-zypper clean && zypper refresh && zypper dup && reboot
-```
-   
-```
-curl -o ~/tumbleweed_base.sh https://raw.githubusercontent.com/FaridZelli/LinuxScripts/main/tumbleweed_base.sh && chmod a+x ~/tumbleweed_base.sh && ~/tumbleweed_base.sh ; rm -f ~/tumbleweed_base.sh
-```
-
-</details>
-   
 # 💡 Tips & Tricks
 These are my personal notes for a fresh Fedora Workstation / KDE install.
    
