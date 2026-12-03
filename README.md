@@ -84,7 +84,7 @@ mkdir -p /etc/dconf/db/{local,gdm}.d && printf '[org/gnome/settings-daemon/plugi
 ## Use proper KDE theme for Qt apps in GNOME
 If Qt apps are displayed incorrectly (e.g. missing icons), add the `QT_QPA_PLATFORMTHEME=kde` environment variable.
 
-You can also increase the scaling factor of Qt apps with `QT_SCALE_FACTOR`:
+You can also increase the scaling factor of Qt apps with `QT_SCALE_FACTOR`. For example:
 ```
 flatpak override --user --env=QT_QPA_PLATFORMTHEME=kde --env=QT_SCALE_FACTOR=1.25
 ```
