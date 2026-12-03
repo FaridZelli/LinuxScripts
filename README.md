@@ -9,7 +9,7 @@ This repository contains my post-installation scripts for various Linux distribu
    
 ### [fedora_ws_base.sh](/fedora_ws_base.sh)
 - This script automates various maintenance tasks required after a fresh installation,   
-  such as installing non-free drivers and codecs.
+  such as setting up DNS over TLS or installing non-free drivers and codecs.
 - Please ensure your system is up-to-date before running the script.
 ```
 dnf clean all && dnf distro-sync --refresh && reboot
