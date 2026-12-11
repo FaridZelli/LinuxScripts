@@ -2,7 +2,7 @@
 
 # Script by Farid Zellipour
 # https://github.com/FaridZelli
-# Last updated 2026-06-05 7:20 PM
+# Last updated 2026-12-11 5:44 AM
 
 # Drop-in configuration file paths for DNS-over-TLS
 RESOLVED_DROPIN="/etc/systemd/resolved.conf.d/99-dns-over-tls-resolved.conf"
@@ -41,7 +41,7 @@ fi
 echo -e "
 https://github.com/FaridZelli/LinuxScripts
 
-This script will reconfigure your \033[36mFedora Workstation 44\033[0m environment.
+This script will reconfigure your \033[36mFedora Workstation\033[0m environment.
 
 Please ensure your system is already up-to-date.
 
@@ -419,11 +419,11 @@ case $ANSWER in
     ;;
 esac
 
-# Ask whether to install remove-retired-packages
+# Ask whether to install post-upgrade maintenance packages
 echo -e "
-\033[33mWould you like to install remove-retired-packages?\033[0m
+\033[33mWould you like to install post-upgrade maintenance packages?\033[0m
 
-1) Yes, install remove-retired-packages
+1) Yes, install remove-retired-packages and clean-rpm-gpg-pubkey
 2) No, skip this step
 0) Exit
 "
@@ -432,8 +432,8 @@ read -p "Your choice:" ANSWER
 # Read input
 case $ANSWER in
   1 ) 
-    # Installing remove-retired-packages
-    dnf install remove-retired-packages
+    # Installing remove-retired-packages and clean-rpm-gpg-pubkey
+    dnf install remove-retired-packages clean-rpm-gpg-pubkey
     ;;
   2 ) 
     # Proceed with the rest of the script
