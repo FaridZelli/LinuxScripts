@@ -5,7 +5,7 @@ This repository contains my post-installation scripts for various Linux distribu
 > All scripts must be run as **root**.  
 > Use `sudo su root` or `su root` before running these commands.
    
-## Fedora Workstation / KDE 44
+## Fedora Workstation / KDE 45
    
 ### [fedora_ws_base.sh](/fedora_ws_base.sh)
 - This script automates various maintenance tasks required after a fresh installation,   
